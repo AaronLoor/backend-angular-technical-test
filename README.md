@@ -24,8 +24,8 @@ Asegúrate de tener instaladas las siguientes herramientas en tu entorno local:
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/AaronLoor/repo-interview-main.git
-cd repo-interview-main
+git clone https://github.com/AaronLoor/backend-angular-technical-test.git
+cd backend-angular-technical-test
 
 # Instalar dependencias del frontend
 npm install
