@@ -27,7 +27,7 @@ Asegúrate de tener instaladas las siguientes herramientas en tu entorno local:
 git clone https://github.com/AaronLoor/backend-angular-technical-test.git
 cd backend-angular-technical-test
 
-# Instalar dependencias del frontend
+# Instalar dependencias
 npm install
 
 # Ejecutar aplicación
